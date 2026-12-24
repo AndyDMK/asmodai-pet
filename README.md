@@ -2,9 +2,11 @@
 
 A pixel-art Dark Angels Interrogator-Chaplain for ChatGPT Work mode and the Linux desktop. Asmodai salutes with his crozius, trades lightning-charged strikes while you work, and answers failure with a furious red glare and an electrified iron halo.
 
+**[Adopt Asmodai in ChatGPT](https://chatgpt.com/s/sharepet_6b2da3bd42a8819188740d420e714b07)**
+
 ![Asmodai cycling through all nine animations and sixteen look poses](all.gif)
 
-## ChatGPT Work mode
+## Manual setup for ChatGPT Work mode
 
 Download [pet.png](pet.png) at its original size. Attach it in a ChatGPT session with Work Pets available and ask:
 
